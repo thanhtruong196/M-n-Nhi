@@ -128,7 +128,25 @@
 
 ---
 
-## 8. PROMPT IDENTITY BLOCK (tiếng Anh — dán vào MỌI prompt tạo ảnh)
+## 8. PROMPT BLOCKS (chọn chế độ theo tình huống)
+
+### 8A. Khi CÓ ảnh tham chiếu (mặc định — ưu tiên tuyệt đối)
+
+**Kỹ thuật delta-only** (skill `photorealistic-person-consistency` + `character-consistency`):
+prompt **KHÔNG mô tả lại khuôn mặt/dáng người** (tránh model tự vẽ lại mặt khác), chỉ gồm:
+
+1. **Câu neo nhận dạng** (dán nguyên văn):
+
+```
+The same woman as in the reference photos — keep her face, hair, skin and beauty mark identical to the references.
+```
+
+2. **Phần thay đổi duy nhất:** outfit · pose · góc máy · bối cảnh · mood · makeup (nếu đổi) · nguồn sáng chiếu lên mặt.
+3. **Photorealism Block (§8C)** — luôn kèm.
+
+### 8B. Khi KHÔNG có ảnh tham chiếu (text-to-image thuần)
+
+Dán full Identity Block:
 
 ```
 The same young Vietnamese woman from the reference photos, early 20s:
@@ -158,12 +176,28 @@ looking away thoughtfully · chin slightly raised, eyes upward ·
 relaxed candid moment
 ```
 
+### 8C. Photorealism Block (LUÔN kèm — mọi chế độ)
+
+```
+Shot on 85mm lens, f/1.8, natural film grain, unretouched skin texture,
+visible pores, subtle flyaway hairs, physically plausible lighting with a
+clearly described key-light direction on the face.
+```
+
+### 8D. Từ CẤM (gây hiệu ứng nhựa/AI — không bao giờ dùng)
+
+```
+smooth skin · airbrushed · hyperrealistic · 3D render · flawless · CGI ·
+perfect skin · doll-like
+```
+
 ---
 
-## 9. WORKFLOW CHỤP (quy trình mỗi khi em yêu cầu)
+## 9. WORKFLOW CHỤP (quy trình mỗi khi em yêu cầu — đã ghép skill)
 
 1. **Chốt concept:** outfit · bối cảnh · ánh sáng · mood · kiểu ảnh (portrait / bán thân / toàn thân).
-2. **Ghim nhận dạng:** luôn ghép *Identity Block* (§8) vào prompt + đính kèm ảnh tham chiếu phù hợp:
+   *(concept có diễn xuất/biểu cảm → dựng Expression Card — skill `facs-character-continuity`)*
+2. **Chọn ref gần nhất** theo pose → góc máy → biểu cảm → hành động (skill `character-consistency`) + đính kèm:
 
 | Kiểu ảnh | Ảnh tham chiếu nên đính kèm |
 |---|---|
@@ -173,9 +207,16 @@ relaxed candid moment
 | Makeup glam đậm | `face-front-car-selfie.png` |
 | Tự nhiên, đời thường | `face-34-right-white-wall.png` + `face-lowangle-up-window.png` |
 
-3. **Chỉ đổi phần concept** (outfit, background, lighting, pose, prop) — KHÔNG đụng khối nhận dạng.
+3. **Viết prompt delta-only (§8A):** chỉ mô tả phần thay đổi + câu neo + Photorealism Block (§8C) +
+   nguồn sáng rõ ràng chiếu lên mặt. **KHÔNG mô tả lại khuôn mặt.**
 4. **Chụp:** tạo ảnh theo concept, giữ đúng tỷ lệ khung hình em yêu cầu.
-5. **Chốt hậu kỳ:** tinh chỉnh ánh sáng/màu nếu cần để giống phong thái các ảnh gốc (ấm, mềm, sạch).
+5. **🔍 Cổng kiểm tra (bắt buộc — skill `photorealistic-person-consistency` §4 + `genai-portrait`):**
+   so ảnh với ref ngay: tỷ lệ mặt · hướng mắt · số ngón tay · viền tóc · vị trí nốt ruồi ·
+   da có "nhựa"/giả không · ánh sáng – bóng đổ có khớp bối cảnh. **Ưu tiên identity hơn style đẹp.**
+   (Cần thì so sánh nhiều candidate bằng `genai-portrait inspect`.)
+6. **Lệch → sửa bậc rẻ nhất** (`skills/character-consistency`): siết guideline
+   (`skills/character-consistency/references/nhi-guidelines.md`) → đổi ref → đổi cách ghép → sinh lại.
+   Ngân sách **2–4 lần thử khác biệt** rồi dừng; giao candidate tốt nhất + báo rõ hạn chế nếu có.
 
 ---
 
@@ -186,3 +227,16 @@ relaxed candid moment
 - ✅ Tỷ lệ body theo `body-sheet-5-angles.png`: eo nhỏ – chân dài – cơ bụng nhẹ.
 - ❌ Không đổi màu da, form mặt, kiểu tóc, màu mắt — trừ khi em **yêu cầu rõ ràng** đổi style.
 - ⚠️ Nếu concept cần tóc khác (uốn, buộc, nhuộm…) → vẫn giữ nguyên gương mặt, chỉ đổi tóc, và ghi chú trong ảnh.
+
+---
+
+## 11. KHO SKILL ĐÃ CÀI (`skills/`)
+
+| Skill | Vai trò trong buổi chụp |
+|---|---|
+| `photorealistic-person-consistency` | **Luật tối thượng**: identity lock, chất liệu ảnh thật, relighting, tự kiểm tra |
+| `character-consistency` | Chọn ref, delta-only, thang 5 bậc chống drift |
+| `facs-character-continuity` | Biểu cảm = delta từ baseline; expression card; cổng review |
+| `genai-portrait` | Nghiệm thu kiểu nhiếp ảnh; lỗi đã biết; ngân sách retry |
+
+Chi tiết & thứ tự áp dụng: `skills/README.md`.
