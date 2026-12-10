@@ -8,6 +8,7 @@ Studio ảnh riêng của **Mẫn Nhi**: nơi lưu "hồ sơ người mẫu" đ�
 ```
 ├── PROFILE.md      # 📖 Style Bible: đặc điểm gương mặt, body, makeup, prompt block, workflow
 ├── references/     # 🖼️ 12 ảnh tham chiếu gốc (góc mặt + sheet body 5 góc)
+├── skills/         # 🎯 Kho skill: photorealistic-person-consistency · character-consistency · facs · genai-portrait
 └── shoots/         # 📸 Ảnh các buổi chụp tạo ra (bản nháp không track; ảnh em chốt sẽ được commit vào repo)
 ```
 
