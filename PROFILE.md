@@ -1,0 +1,188 @@
+# 📸 HỒ SƠ NGƯỜI MẪU — MẪN NHI (Style Bible)
+
+> Tài liệu "học mặt – học dáng" của Mẫn Nhi. Mọi lần tạo ảnh đều phải đối chiếu tài liệu này
+> và đính kèm ảnh tham chiếu trong `references/` để giữ đúng gương mặt – body của em.
+
+---
+
+## 1. CHÂN DUNG TỔNG QUAN / IDENTITY SNAPSHOT
+
+| Hạng mục | Mô tả |
+|---|---|
+| Tên | Mẫn Nhi |
+| Tuổi cảm nhận | Đầu – giữa tuổi 20 |
+| Quốc tịch / nét | Gái Việt, nét Á Đông pha kiểu Hàn – Douyin |
+| Phong cách chủ đạo | **Clean girl** pha **K-beauty / Douyin** — trong trẻo, say mê, hơi mơ màng |
+| Thần thái | Đẹu, trầm tư, mơ màng (pensive – dreamy – calm cool), ít khi cười mỉm rõ |
+| Nước da | Trắng sứ (porcelain), undertone ấm ánh đào (peachy), finish **glass skin** ẩm mượt |
+| Dáng người | Slim-toned kiểu vũ công: eo nhỏ, cơ bụng nhẹ, chân dài |
+
+---
+
+## 2. GƯƠNG MẶT — CHI TIẾT TỪNG VÙNG
+
+### Form khuôn mặt
+- Khuôn **oval mềm hơi hình trái tim (heart-shaped)**, đường hàm V-line nhưng cằm nhỏ tròn.
+- Gò má cao, má "táo" đầy đặn → tạo độ trẻ trung, baby-face nhưng vẫn sang.
+- Tỷ lệ gương mặt hài hòa: trán vừa (ẩn dưới mái), mắt to, cằm nhỏ.
+
+### Da
+- Rất sáng, đều màu, gần như không tì vết.
+- Finish **dewy / glass skin**: có độ ẩm bắt sáng ở trán, sống mũi, gò má, cằm.
+
+### Mắt (đặc điểm nhận dạng mạnh nhất)
+- **To, dáng almond hơi xếch nhẹ lên ở khoé ngoài**, mí rõ (double eyelid).
+- Đeo **lens màu nâu-xám (hazel grey-brown)** — luôn giữ yếu tố này.
+- Lông mi **dài, cong, tơi từng sợi** (wispy lashes), không dày cộm.
+- Eyeliner **nâu-đen mảnh, cánh nhẹ (soft wing)** ở khoé ngoài.
+- Eyeshadow tông **peachy-pink nhạt**, tán mỏng quanh mắt, đôi khi có độ ẩm nhẹ.
+
+### Lông mày
+- Dáng **thẳng kiểu Hàn**, hơi feathered ở đầu mày, màu nâu-đen, độ đậm vừa — không sắc cạnh.
+
+### Mũi
+- Nhỏ, thẳng, sống cao vừa phải, **đầu mũi tròn nhỏ** — không nhọn gắt.
+
+### Môi
+- **Đầy đặn**, môi dưới dày hơn môi trên, **cupid's bow rõ**, viền môi mềm (không viền gắt).
+- Tông son mặc định: **peachy-coral / hồng đất (rose) / hồng tím nhạt (mauve)**.
+- Finish hay dùng: **glossy / gradient**; bản "đậm" hơn: đỏ hồng glossy (ảnh selfie xe).
+
+### ⭐ Nốt ruồi son (beauty mark — chi tiết nhận dạng)
+- Một **chấm nhỏ dưới khoé mắt, trên gò má**. Ảnh tham chiếu chính (selfie xe, hoodie xám)
+  nằm ở **dưới khoé mắt TRÁI** → **lấy chuẩn: nốt ruồi dưới khoé mắt trái**.
+- Giữ nguyên vị trí này trong mọi ảnh để nhận dạng nhất quán.
+
+---
+
+## 3. TÓC
+
+- **Đen tuyền ánh nâu (jet black)**, thẳng mượt, độ dài **qua ngực**.
+- **Mái thưa Hàn Quốc (see-through wispy bangs)** — thưa, nhẹ, chạm lông mày, thấy được trán thoảng qua.
+- **Layer ôm mặt (face-framing layers)** hai bên, ngôi giữa nhẹ.
+- Bề mặt tóc: mượt, hơi ánh sáng (healthy shine), không xoăn (trừ khi concept yêu cầu đổi kiểu).
+
+---
+
+## 4. BODY — TỪ SHEET 5 GÓC (`references/body-sheet-5-angles.png`)
+
+| Hạng mục | Mô tả |
+|---|---|
+| Tổng thể | Slim-toned, kiểu vũ công/fitness nhẹ — thon nhưng có cơ |
+| Vai – ngực | Vai nhỏ thanh, ngực nhỏ-vừa tự nhiên |
+| Eo | **Rất nhỏ**, bụng phẳng, **cơ bụng hiện nhẹ (soft abs)** |
+| Hông – mông | Hông gọn, **mông tròn đầy** (slim-thigh tỷ lệ đẹp) |
+| Chân | **Rất dài** so với tỷ lệ thân, đùi – bắp chân thon có cơ nhẹ |
+| Da body | Trắng sáng đồng đều với da mặt |
+| Bàn chân | Nhỏ, đi chân trần trong ảnh tham chiếu |
+| Tư thế | Đứng thẳng, thả lỏng vai, mũi chân hơi hướng ra |
+
+5 góc đã có sẵn: **Chính diện · Trái 45° · Phải 45° · Trái 90° · Phải 90°**.
+
+---
+
+## 5. MAKEUP SIGNATURE
+
+### Bản mặc định (dùng trừ khi em yêu cầu khác)
+- **Base:** cushion mỏng, glass skin, che khuyết điểm tối thiểu.
+- **Blush:** peachy-pink **tán cao trên gò má**, hơi "say rượu" nhẹ (douyin style).
+- **Mắt:** shadow peachy nhạt + liner cánh mảnh + mi cong tơi.
+- **Môi:** glossy peach-rose, tán gradient (đậm trong – nhạt viền).
+
+### Các biến thể đã có trong ảnh tham chiếu
+| Biến thể | Ảnh mẫu | Đặc điểm |
+|---|---|---|
+| Glam glossy | `face-front-car-selfie.png` | Môi đỏ hồng bóng, liner cánh rõ, blush ấm |
+| Matte thanh lịch | `face-front-bright-warm.png` | Môi hồng tím lì, trang điểm nền kỹ hơn |
+| No-makeup nude | `face-34-right-white-wall.png` | Gần như để mộc, môi hồng nude |
+| Đẹu mơ màng | `face-lowangle-up-window.png` | Da căng bóng, môi nude bóng, ánh mắt ngước lên |
+
+---
+
+## 6. THẦN THÁI & BIỂU CẢM
+
+- Mặc định: **nhìn xa, trầm tư, môi hé nhẹ** — kiểu "nàng thơ" (calm, dreamy, pensive).
+- Ánh mắt: nhìn xa qua camera hoặc liếc nhẹ sang một bên, không trừng to, không cười mỉm lộ liễu.
+- Các mood đã có mẫu: **mơ màng ngước lên** · **lạnh lùng cool** · **e ấp tay vén tóc** · **tự nhiên đời thường**.
+
+---
+
+## 7. THƯ VIỆN GÓC MẶT ĐÃ HỌC (`references/`)
+
+| File | Góc / Bối cảnh | Ghi chú makeup |
+|---|---|---|
+| `face-front-car-selfie.png` | Chính diện, selfie trong xe, cầm điện thoại | Glam glossy, liner cánh |
+| `face-front-outdoor-green.png` | Chính diện, ngoài trời, bokeh xanh | Tự nhiên, môi coral |
+| `face-front-grey-hoodie.png` | Chính diện close-up, hoodie xám, nền xám | Blush peachy, môi salmon |
+| `face-front-bright-warm.png` | Chính diện, nền sáng ấm | Môi matte mauve, liner nhẹ |
+| `face-34-up-right-white.png` | 3/4 nghiêng phải, ngước cằm, nền trắng | Nude, minimal |
+| `face-34-right-white-wall.png` | 3/4 nghiêng phải, tường trắng, áo trắng | No-makeup nude |
+| `face-34-right-grey-hoodie.png` | 3/4 nghiêng phải, hoodie xám | Glam nhẹ, môi rose bóng |
+| `face-34-right-hoodie-white.png` | 3/4 nghiêng phải, hoodie, nền trắng | Môi rose bóng, wing nhẹ |
+| `face-34-right-outdoor.png` | 3/4 nghiêng phải, ngoài trời, sáng tự nhiên | Nude glossy |
+| `face-34-left-hand-in-hair.png` | 3/4 nghiêng trái, tay vén tóc | Nude, e ấp |
+| `face-lowangle-up-window.png` | Ngước lên, ánh sáng cửa sổ | Glass skin, môi nude bóng |
+| `body-sheet-5-angles.png` | Body 5 góc (trước/sau 45°/90°) | Trang phục đen 2 mảnh, nền xám |
+
+*(Ghi chú tên file gốc lúc upload: `6CdDQ0o8J…`, `1796911387912…`, `1796914011853…`, `1796916153930…`, `bbb`, `bnvn`, `lklk`, `llll`, `mmm`, `mmn`, `nbcc`, `oko`.)*
+
+---
+
+## 8. PROMPT IDENTITY BLOCK (tiếng Anh — dán vào MỌI prompt tạo ảnh)
+
+```
+The same young Vietnamese woman from the reference photos, early 20s:
+porcelain-fair dewy glass skin with warm peachy undertone, soft oval
+heart-shaped face with a rounded small chin and full apple cheeks,
+large slightly upturned almond eyes with grey-brown contact lenses,
+long wispy curled lashes, thin soft winged brown-black eyeliner,
+straight soft dark feathered brows, small straight nose with a rounded
+tip, full pouty lips with a defined cupid's bow, tiny beauty mark below
+her left eye, long straight jet-black hair with wispy see-through
+Korean bangs and face-framing layers, slim toned dancer-like body with
+long legs, narrow waist and soft abs.
+```
+
+### Makeup mặc định (dán thêm nếu concept không chỉ định khác)
+
+```
+Clean-girl K-beauty makeup: peachy-pink blush high on the cheeks,
+glossy peach-rose gradient lips, subtle peachy eyeshadow, glass-skin finish.
+```
+
+### Từ khoá thần thái (chọn 1 theo concept)
+
+```
+dreamy pensive gaze · calm cool expression · soft shy smile ·
+looking away thoughtfully · chin slightly raised, eyes upward ·
+relaxed candid moment
+```
+
+---
+
+## 9. WORKFLOW CHỤP (quy trình mỗi khi em yêu cầu)
+
+1. **Chốt concept:** outfit · bối cảnh · ánh sáng · mood · kiểu ảnh (portrait / bán thân / toàn thân).
+2. **Ghim nhận dạng:** luôn ghép *Identity Block* (§8) vào prompt + đính kèm ảnh tham chiếu phù hợp:
+
+| Kiểu ảnh | Ảnh tham chiếu nên đính kèm |
+|---|---|
+| Chân dung chính diện | `face-front-outdoor-green.png` + `face-front-grey-hoodie.png` |
+| Chân dung 3/4 / nghiêng | `face-34-right-grey-hoodie.png` + `face-34-left-hand-in-hair.png` |
+| Toàn thân / lookbook | `body-sheet-5-angles.png` + `face-front-outdoor-green.png` |
+| Makeup glam đậm | `face-front-car-selfie.png` |
+| Tự nhiên, đời thường | `face-34-right-white-wall.png` + `face-lowangle-up-window.png` |
+
+3. **Chỉ đổi phần concept** (outfit, background, lighting, pose, prop) — KHÔNG đụng khối nhận dạng.
+4. **Chụp:** tạo ảnh theo concept, giữ đúng tỷ lệ khung hình em yêu cầu.
+5. **Chốt hậu kỳ:** tinh chỉnh ánh sáng/màu nếu cần để giống phong thái các ảnh gốc (ấm, mềm, sạch).
+
+---
+
+## 10. QUY ƯỚC GIỮ NHẬN DẠNG (bất di bất dịch)
+
+- ✅ Luôn giữ: **tóc đen dài qua ngực + mái thưa**, **da porcelain glass-skin**, **môi đầy**,
+  **mắt nâu-xám lens**, **nốt ruồi dưới khoé mắt trái**.
+- ✅ Tỷ lệ body theo `body-sheet-5-angles.png`: eo nhỏ – chân dài – cơ bụng nhẹ.
+- ❌ Không đổi màu da, form mặt, kiểu tóc, màu mắt — trừ khi em **yêu cầu rõ ràng** đổi style.
+- ⚠️ Nếu concept cần tóc khác (uốn, buộc, nhuộm…) → vẫn giữ nguyên gương mặt, chỉ đổi tóc, và ghi chú trong ảnh.
