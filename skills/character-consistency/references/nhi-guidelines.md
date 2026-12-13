@@ -19,6 +19,8 @@ Same slim toned body as the reference: long legs, narrow waist with soft abs, na
 
 - Ngón tay dị dạng → `natural hands, five fingers each, relaxed fingers`
 - Thừa tay / tay thứ 3 (đã xảy ra 2026-12) → `exactly two arms and two hands in total, no extra limbs`
+- Nốt ruồi nhân bản (đã xảy ra 2026-12) → `exactly ONE beauty mark below her LEFT eye only, no other marks or moles anywhere on the face`
+- Tay áo/bow lệch phom (đã xảy ra 2026-12) → soi riêng tay áo + nơ + cổ váy ở MỌI shot; đối chiếu với ảnh ĐÃ DUYỆT gần nhất, đừng so với trí nhớ
 - Da nhựa/ảnh ảo → xem §8D `PROFILE.md` (danh sách từ cấm) + §8C (camera spec)
 - Viền tóc halo → `fine hair edges blending naturally into the background, no halo`
 - Đổi mặt kiểu "anh em" (sibling face) → siết delta-only + đổi ref gần pose hơn
