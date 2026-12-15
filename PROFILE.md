@@ -240,3 +240,14 @@ perfect skin · doll-like
 | `genai-portrait` | Nghiệm thu kiểu nhiếp ảnh; lỗi đã biết; ngân sách retry |
 
 Chi tiết & thứ tự áp dụng: `skills/README.md`.
+
+## REF POLICY (cập nhật BẮT BUỘC)
+- MẶT + THÂN (identity): CHỈ dùng 12 ảnh thật trong `references/`. TUYỆT ĐỐI KHÔNG dùng ảnh master/model sinh (`shoots/cafe-furset/canon-face-*`) hay bất kỳ ảnh nào khác làm ref mặt.
+- Ref mặt chính: `references/face-front-outdoor-green.png` (mặt thẳng) + `references/face-34-right-grey-hoodie.png` (3/4).
+- OUTFIT: vẫn lấy từ ảnh sản phẩm (vd `outfit-ref-02`) — chỉ dùng cho quần áo, không bao giờ lấy mặt/thân từ đó.
+- Lý do (user: "Từ nay chỉ được lấy các ảnh này của tôi làm ref thôi nhé. Không được lấy chỗ khác"): ảnh thật của user là tiêu chuẩn danh tính duy nhất.
+
+## SỬA LUẬT NỐT RUỒI (quan trọng)
+- Nốt ruồi: ĐÚNG MỘT chấm nhỏ ở má, dưới con mắt bên TRÁI của tấm ảnh (cùng phía với ảnh references/) — KHÔNG dùng câu "below her LEFT eye" nữa (câu đó làm model để sai bên).
+- Prompt wording chuẩn: "Exactly ONE small beauty mark on the cheek just below the eye on the LEFT side of the photo as viewed — same position as in IMAGE 1. No other marks."
+- Gốc mặt hiện tại: shoots/cafe-furset/master-a2.png (em chọn A, sửa nốt ruồi) — dùng làm ref mặt cho đến khi em thay.
