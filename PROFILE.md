@@ -251,3 +251,7 @@ Chi tiết & thứ tự áp dụng: `skills/README.md`.
 - Nốt ruồi: ĐÚNG MỘT chấm nhỏ ở má, dưới con mắt bên TRÁI của tấm ảnh (cùng phía với ảnh references/) — KHÔNG dùng câu "below her LEFT eye" nữa (câu đó làm model để sai bên).
 - Prompt wording chuẩn: "Exactly ONE small beauty mark on the cheek just below the eye on the LEFT side of the photo as viewed — same position as in IMAGE 1. No other marks."
 - Gốc mặt hiện tại: shoots/cafe-furset/master-a2.png (em chọn A, sửa nốt ruồi) — dùng làm ref mặt cho đến khi em thay.
+
+## CONCEPT NGHỈ HƯU (10/12/2026)
+- Crop Farang / furset / quán cà phê furset: EM BỎ — "Quên concept cho bộ đồ này đi". Không tái sử dụng outfit text lock, không nhắc lại.
+- Giữ nguyên: gốc mặt master-a2 (em chốt "chuẩn mặt"), luật nốt ruồi trái tấm ảnh, style ảnh điện thoại + grain, mặt lạnh.
