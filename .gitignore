@@ -1,0 +1,3 @@
+# Ảnh các buổi chụp là bản nháp, không đưa vào git
+# (chỉ commit những tấm được chọn/chốt — dùng `git add -f`)
+shoots/
